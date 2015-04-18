@@ -4,3 +4,6 @@ When kasi has some problem, it will respond the structured json message to the c
 
 ## Type
 
+### status: 0
+
+failed to connect or get the valid response from target API server.
